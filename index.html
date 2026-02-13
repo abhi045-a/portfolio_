@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Abhinav Anand — Portfolio</title>
+    <meta name="description" content="Portfolio of Abhinav Anand — Frontend Developer" />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Load JS with defer for progressive enhancement -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="brand" href="#home">Abhinav Anand</a>
+        <nav class="nav" id="main-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-card">
+          <div class="hero-content">
+            <h1>Hello, I'm <span class="accent">Abhinav Anand</span></h1>
+            <p class="lead">Frontend developer with a background in C and C++. I build clean, responsive interfaces and prioritize fast experiences.</p>
+            <div class="hero-ctas">
+              <a class="btn primary" href="#contact">Get in touch</a>
+              <a class="btn ghost" href="https://github.com/abhi045-a" target="_blank" rel="noopener">View GitHub</a>
+            </div>
+          </div>
+          <div class="hero-meta">
+            <ul class="meta-list">
+              <li><strong>College</strong><span>NIT Patna</span></li>
+              <li><strong>Roll No.</strong><span>2504098</span></li>
+              <li><strong>Branch</strong><span>ECE</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About Me</h2>
+          <div class="about-grid">
+            <div class="about-card card">
+              <!-- Short bio using provided details -->
+              <p>I'm Abhinav Anand, a student at NIT Patna (ECE) and a frontend developer. I love turning designs into usable interfaces and learning modern web techniques.</p>
+              <p>My background in C and C++ gives me a solid understanding of performance and algorithms—useful when building smooth, efficient frontend experiences.</p>
+            </div>
+            <div class="contact-card card">
+              <h3>Contact Info</h3>
+              <p><strong>Email:</strong> <a href="mailto:anandabhinav171@gmail.com">anandabhinav171@gmail.com</a></p>
+              <p><strong>GitHub:</strong> <a href="https://github.com/abhi045-a" target="_blank" rel="noopener">github.com/abhi045-a</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <p class="muted">A concise set of skills based on your input.</p>
+          <div class="skills-grid">
+            <!-- Skill cards (beginner-friendly structure) -->
+            <div class="skill card">Frontend Developer</div>
+            <div class="skill card">C</div>
+            <div class="skill card">C++</div>
+            <div class="skill card">JavaScript</div>
+            <div class="skill card">Git & GitHub</div>
+            <div class="skill card">Responsive Design</div>
+            <div class="skill card">HTML & CSS</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          <h2>Contact</h2>
+          <p class="muted">Feel free to send a message — I'll reply to emails at the address below.</p>
+
+          <div class="contact-grid">
+            <form id="contactForm" class="contact-form card" autocomplete="off">
+              <!-- Simple contact form; JS will open a mailto link on submit -->
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" id="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" id="email" placeholder="Your email" required />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea name="message" id="message" rows="5" placeholder="Short message" required></textarea>
+              </label>
+              <div class="form-actions">
+                <button type="submit" class="btn primary">Send Email</button>
+                <button type="reset" class="btn ghost">Reset</button>
+              </div>
+            </form>
+
+            <aside class="card contact-info">
+              <h3>Quick Contact</h3>
+              <p><strong>Email</strong><br /><a href="mailto:anandabhinav171@gmail.com">anandabhinav171@gmail.com</a></p>
+              <p><strong>GitHub</strong><br /><a href="https://github.com/abhi045-a" target="_blank" rel="noopener">github.com/abhi045-a</a></p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>© 2026 Abhinav Anand • Built with HTML, CSS & JavaScript</p>
+        <p class="muted small">Designed for deployment on Vercel / GitHub Pages.</p>
+      </div>
+    </footer>
+  </body>
+</html>
